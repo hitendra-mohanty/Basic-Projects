@@ -1,0 +1,34 @@
+#gameDiv{
+    text-align: center;
+    border: 3px solid;
+    border-radius: 25px;
+    background-color:lightgray;
+    font-family: 'consolas',cursive;
+    padding: 15px;
+}
+
+.choiceBtn{
+    line-height: 30px;
+    width: 150px;
+}
+#rockBtn{
+    background-color:grey;
+    color: white;
+}
+#paperBtn{
+    background-color: antiquewhite;
+}
+#scissorsBtn{
+    background-color: burlywood;
+}
+
+
+#playerText{
+    color: blue;
+}
+#computerText{
+    color: red;
+}
+#resultText{
+    color: orange;
+}

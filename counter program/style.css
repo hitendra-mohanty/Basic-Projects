@@ -1,0 +1,7 @@
+#countLabel{
+    display: block;
+    /*we can also use display:flex: ; */
+    text-align: center;
+    /* and justify-content: center;*/
+    font-size: 10em;
+}

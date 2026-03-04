@@ -1,0 +1,24 @@
+body{
+    background-image: url(wallpaperflare.com_wallpaper.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed; /* keeps the background image fixed along the webpage */
+    margin: 0;
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center; /*used for aligning items vertically */
+    height: 100vh;       /* used for aligning items in the center of the page*/          
+}
+#clock{
+    font-family: monospace;
+    font-size: 6.5rem;
+    font-weight: bold;
+    text-align: center;
+    color:white;
+    backdrop-filter: blur(2px); /*adds blur */
+    background-color:rgba(0, 208, 255, 0.193); /*adds color around the clock */
+    width: 100%;
+}
